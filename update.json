@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "appName": "GPS Cam by Shamail",
-  "latestVersion": "2.0.1",
-  "latestVersionCode": 4,
+  "latestVersion": "2.0.2",
+  "latestVersionCode": 5,
   "minimumSupportedVersionCode": 3,
   "mandatoryUpdate": false,
   "apkUrl": "https://github.com/Shamailjutt/gps-cam-by-shamail-updates/releases/latest/download/app-release.apk",
   "releasePageUrl": "https://github.com/Shamailjutt/gps-cam-by-shamail-updates/releases/latest",
   "updateTitle": "GPS Cam by Shamail update",
-  "updateMessage": "A new version of GPS Cam by Shamail is available.",
-  "releaseNotes": "Version 2.0.1. First public signed release."
+  "updateMessage": "Version 2.0.2 is available. Update now to install the latest version.",
+  "releaseNotes": "Version 2.0.2. First in-app update system test."
 }
