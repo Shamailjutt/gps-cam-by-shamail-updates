@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "appName": "GPS Cam by Shamail",
-  "latestVersion": "2.0.2",
-  "latestVersionCode": 5,
-  "minimumSupportedVersionCode": 5,
+  "latestVersion": "2.0.3",
+  "latestVersionCode": 6,
+  "minimumSupportedVersionCode": 6,
   "mandatoryUpdate": true,
-  "apkUrl": "https://github.com/Shamailjutt/gps-cam-by-shamail-updates/releases/latest/download/app-release.apk",
-  "releasePageUrl": "https://github.com/Shamailjutt/gps-cam-by-shamail-updates/releases/latest",
-  "updateTitle": "GPS Cam by Shamail update",
-  "updateMessage": "Version 2.0.2 is available. Update now to install the latest version.",
-  "releaseNotes": "Version 2.0.2. First in-app update system test."
+  "apkUrl": "https://github.com/Shamailjutt/gps-cam-by-shamail-updates/releases/download/2.0.3/app-release.apk",
+  "releasePageUrl": "https://github.com/Shamailjutt/gps-cam-by-shamail-updates/releases/tag/2.0.3",
+  "updateTitle": "GPS Cam by Shamail 2.0.3",
+  "updateMessage": "Version 2.0.3 is available. Update now to install the latest version.",
+  "releaseNotes": "Integrated Start.io advertising SDK. Added supported advertising formats. Improved advertisement management. Improved stability and reliability."
 }
